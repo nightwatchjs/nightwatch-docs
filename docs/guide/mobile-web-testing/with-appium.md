@@ -17,7 +17,7 @@ In an end-end scenario Nightwatch makes request to Appium server, server talks t
 
 ### Install Appium
 
-First step is to [download and setup Appium](https://appium.io/docs/en/about-appium/getting-started/?lang=en#installing-appium). 
+First step is to [download and setup Appium](https://appium.io/docs/en/latest/quickstart/?lang=en). 
 
 ### Configuration
 We can add configuration in Nightwatch to run our tests on mobile devices running locally against the Appium server:
@@ -47,7 +47,7 @@ We can add configuration in Nightwatch to run our tests on mobile devices runnin
 }
 </code></pre></div>
 
-You can find more details regarding capabilities and on [Appium docs](http://appium.io/docs/en/writing-running-appium/caps/)
+You can find more details regarding capabilities and on [Appium docs](https://appium.io/docs/en/latest/guides/caps/)
 
 ### Write a basic test
 
@@ -81,7 +81,7 @@ Gestures are widely used while interacting with mobile devices. There are two wa
 
 ##### 1) Using non-standard APIs from Appium 
 
-These APIs are platform specific. You can refer more on this on [Appium docs](https://appium.io/docs/en/about-appium/intro/). To generate a swipe gesture on an iOS device the command would look like:
+These APIs are platform specific. You can refer more on this on [Appium docs](https://appium.io/docs/en/latest/intro/). To generate a swipe gesture on an iOS device the command would look like:
 
 <div class="sample-test"><pre class="language-javascript"><code>browser.execute('mobile: swipe', args);</code></pre></div>
 
